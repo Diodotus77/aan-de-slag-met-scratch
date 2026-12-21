@@ -4,15 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aan de slag met Scratch</title>
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <header class="top">
   <a class="logo" href="#/" id="site-title">Aan de slag met Scratch</a>
   <nav>
-    <a href="#/" id="nav-missions">Missies</a>
-    <a href="#/help" id="nav-help">Hulp</a>
-    <a href="#/teachers" id="nav-teachers">Voor begeleiders</a>
+    <a href="#/" data-route="path" data-label="navPath">Leerlijn</a>
+    <a href="#/scratch" data-route="scratch" data-label="navScratch">Scratch</a>
+    <a href="#/python" data-route="python" data-label="navPython">Python</a>
+    <a href="#/techniek" data-route="tech" data-label="navTech">Over de techniek</a>
+    <a href="#/help" data-route="help" data-label="navHelp">Hulp</a>
+    <a href="#/teachers" data-route="teachers" data-label="navTeachers">Voor begeleiders</a>
   </nav>
   <div class="lang" role="group" aria-label="Taal / Language">
     <button type="button" data-lang="nl">NL</button>
@@ -23,7 +26,10 @@
 <footer id="footer"></footer>
 <script src="https://cdn.jsdelivr.net/npm/scratchblocks@3.6.4/build/scratchblocks.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/scratchblocks@3.6.4/build/translations-all.js"></script>
-<script src="content.js?v=3"></script>
-<script src="app.js?v=3"></script>
+<script src="content.js?v=5"></script>
+<script src="leerlijn.js?v=5"></script>
+<script src="techniek.js?v=5"></script>
+<script src="editor.js?v=5"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

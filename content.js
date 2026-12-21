@@ -3,13 +3,17 @@
 // {{nederlands|engels}} in een blok is tekst die per taal verschilt, zoals wat een sprite zegt.
 
 const VERSIE = {
-  nl: "Versie 1, 21 december 2026. Een beginnerscursus Scratch in missies, voor kinderen vanaf ongeveer tien jaar.",
-  en: "Version 1, 21 December 2026. A beginners' course in Scratch, in missions, for children aged about ten and up."
+  nl: "Versie 2, 21 december 2026. Een leerlijn van Scratch naar Python, met missies en gesprekken over de techniek, voor kinderen vanaf ongeveer tien jaar.",
+  en: "Version 2, 21 December 2026. A learning path from Scratch to Python, with missions and conversations about technology, for children aged about ten and up."
 };
 
 const UI = {
   siteTitle: { nl: "Aan de slag met Scratch", en: "Getting started with Scratch" },
   navMissions: { nl: "Missies", en: "Missions" },
+  navPath: { nl: "Leerlijn", en: "Learning path" },
+  navScratch: { nl: "Scratch", en: "Scratch" },
+  navPython: { nl: "Python", en: "Python" },
+  navTech: { nl: "Over de techniek", en: "About technology" },
   navHelp: { nl: "Hulp", en: "Help" },
   navTeachers: { nl: "Voor begeleiders", en: "For teachers" },
   mission: { nl: "Missie", en: "Mission" },
@@ -37,10 +41,10 @@ const UI = {
 };
 
 const HOME = {
-  title: { nl: "Aan de slag met Scratch", en: "Getting started with Scratch" },
+  title: { nl: "Scratch-missies", en: "Scratch missions" },
   intro: {
-    nl: "Met Scratch maak je zelf spellen en verhalen door blokken aan elkaar te klikken. Op deze site werk je in missies. Elke missie leert je iets nieuws, en je werkt in je eigen tempo.",
-    en: "With Scratch you make your own games and stories by snapping blocks together. On this site you work in missions. Each mission teaches you something new, and you work at your own pace."
+    nl: "Met Scratch maak je zelf spellen en verhalen door blokken aan elkaar te klikken. Je werkt in missies. Elke missie leert je iets nieuws, en je werkt in je eigen tempo.",
+    en: "With Scratch you make your own games and stories by snapping blocks together. You work in missions. Each mission teaches you something new, and you work at your own pace."
   },
   howTitle: { nl: "Hoe werkt het?", en: "How does it work?" },
   how: {
@@ -891,16 +895,75 @@ const HELP = {
       nl: "<b>Vraag het aan een ander kind, en daarna aan je begeleider.</b> Vertel wat je verwacht en wat er echt gebeurt.",
       en: "<b>Ask another child, and then your teacher.</b> Say what you expect and what really happens."
     }
+  ],
+  scratchTitle: { nl: "In Scratch", en: "In Scratch" },
+  pyTitle: { nl: "In Python", en: "In Python" },
+  pyIntro: {
+    nl: "Python laat bij een fout een melding zien. Lees vooral de onderste regel. Daar staat wat voor fout het is, en erboven staat op welke regel Python vastliep.",
+    en: "When something is wrong, Python shows an error message. Read the bottom line first. It says what kind of error it is, and above it you see the line where Python got stuck."
+  },
+  pyItems: [
+    {
+      nl: "<b>SyntaxError.</b> Python begrijpt de regel niet. Kijk op de regel die Python noemt en op de regel erboven. Vaak mist er een haakje of een aanhalingsteken, of de dubbele punt aan het eind van een regel met if, for, while of def.",
+      en: "<b>SyntaxError.</b> Python does not understand the line. Look at the line Python names and at the line above it. Often a bracket or a quotation mark is missing, or the colon at the end of a line with if, for, while or def."
+    },
+    {
+      nl: "<b>IndentationError.</b> De spaties aan het begin van een regel kloppen niet. Regels die bij dezelfde herhaling of keuze horen, staan precies even ver naar rechts, meestal vier spaties.",
+      en: "<b>IndentationError.</b> The spaces at the start of a line are wrong. Lines that belong to the same loop or choice are indented by exactly the same amount, usually four spaces."
+    },
+    {
+      nl: "<b>NameError.</b> Python kent een naam niet. Kijk of je de naam precies zo schreef als de eerste keer, met dezelfde hoofdletters, en of tekst tussen aanhalingstekens staat.",
+      en: "<b>NameError.</b> Python does not know a name. Check that you wrote the name exactly as the first time, with the same capital letters, and that text is between quotation marks."
+    },
+    {
+      nl: "<b>ValueError.</b> Je typte een woord waar Python een getal verwachtte, bijvoorbeeld bij <code class=\"py\">int(input())</code>. Start opnieuw en typ een getal.",
+      en: "<b>ValueError.</b> You typed a word where Python expected a number, for example with <code class=\"py\">int(input())</code>. Run it again and type a number."
+    },
+    {
+      nl: "<b>De schildpad reageert niet op de toetsen.</b> Klik eerst één keer in het venster of op het tekenveld van de schildpad.",
+      en: "<b>The turtle does not respond to the keys.</b> Click once in the turtle's window or drawing area first."
+    },
+    {
+      nl: "<b>Het programma stopt niet.</b> Klik op de rode stopknop in Thonny of op Stop in de editor op deze site. Kijk daarna of de voorwaarde bij <code class=\"py\">while</code> ooit onwaar kan worden.",
+      en: "<b>The program does not stop.</b> Click the red stop button in Thonny or Stop in the editor on this site. Then check whether the condition after <code class=\"py\">while</code> can ever become false."
+    }
   ]
 };
 
 const TEACHERS = {
   title: { nl: "Voor begeleiders", en: "For teachers" },
   intro: {
-    nl: "Deze site is een beginnerscursus Scratch voor kinderen vanaf ongeveer tien jaar. Er zijn elf missies, van Begin hier tot een eigen project. Elk kind werkt in eigen tempo, en er is geen vaste tijd per missie.",
-    en: "This site is a beginners' course in Scratch for children aged about ten and up. There are eleven missions, from Start here to a project of their own. Each child works at their own pace, and there is no set time per mission."
+    nl: "Deze site is een leerlijn voor kinderen vanaf ongeveer tien jaar, van werken zonder computer via Scratch, de micro:bit en Hedy naar Python. Het doel is dat kinderen begrijpen wat een computer is en hoe hij werkt, zodat ze de techniek zelf en creatief kunnen gebruiken zonder afhankelijk te zijn van één aanbieder. Naast de missies zijn er gesprekken over de techniek zelf. Elk kind werkt in eigen tempo, en er is geen vaste tijd per missie.",
+    en: "This site is a learning path for children aged about ten and up, from working without a computer through Scratch, the micro:bit and Hedy to Python. The aim is that children understand what a computer is and how it works, so they can use technology creatively and independently, without depending on one provider. Besides the missions there are conversations about technology itself. Each child works at their own pace, and there is no set time per mission."
   },
-  tableTitle: { nl: "Wat er in elke missie nieuw is", en: "What is new in each mission" },
+  tableTitle: { nl: "Wat er in elke Scratch-missie nieuw is", en: "What is new in each Scratch mission" },
+  toolsTitle: { nl: "Het gereedschap in de leerlijn", en: "The tools in the learning path" },
+  toolsIntro: {
+    nl: "Bij de keuze van het gereedschap telt dat kinderen niet afhankelijk worden van één bedrijf. Alles is gratis, en alles behalve de online editors werkt ook zonder internet.",
+    en: "In choosing the tools, what counts is that children do not come to depend on one company. Everything is free, and everything except the online editors also works without internet."
+  },
+  toolsHead: {
+    nl: ["Stap", "Gereedschap", "Open source", "Account nodig", "Zonder internet", "Op een Chromebook"],
+    en: ["Step", "Tool", "Open source", "Account needed", "Without internet", "On a Chromebook"]
+  },
+  toolsRows: {
+    nl: [
+      ["1", "Kaartjes en papier, met ideeën van csunplugged.org", "", "nee", "ja", ""],
+      ["2", "Scratch (scratch.mit.edu)", "ja", "nee, alleen om online op te slaan", "met de Scratch-app, of op Linux met TurboWarp", "ja"],
+      ["3", "MakeCode voor de micro:bit (makecode.microbit.org)", "ja", "nee", "nee", "ja"],
+      ["4", "Hedy (hedy.org)", "ja", "nee, alleen voor een klas", "nee", "ja"],
+      ["5", "Thonny (thonny.org)", "ja", "nee", "ja", "meestal niet"],
+      ["5", "De Python-editor op deze site, met Skulpt", "ja", "nee", "nee", "ja"]
+    ],
+    en: [
+      ["1", "Cards and paper, with ideas from csunplugged.org", "", "no", "yes", ""],
+      ["2", "Scratch (scratch.mit.edu)", "yes", "no, only to save online", "with the Scratch app, or TurboWarp on Linux", "yes"],
+      ["3", "MakeCode for the micro:bit (makecode.microbit.org)", "yes", "no", "no", "yes"],
+      ["4", "Hedy (hedy.org)", "yes", "no, only for a class", "no", "yes"],
+      ["5", "Thonny (thonny.org)", "yes", "no", "yes", "usually not"],
+      ["5", "The Python editor on this site, using Skulpt", "yes", "no", "no", "yes"]
+    ]
+  },
   tableHead: { nl: ["Missie", "Begrip", "Nieuwe blokken"], en: ["Mission", "Concept", "New blocks"] },
   newBlocks: [
     "move (10) steps",
@@ -953,9 +1016,30 @@ const TEACHERS = {
       }
     },
     {
+      title: { nl: "De leerlijn gebruiken", en: "Using the learning path" },
+      list: {
+        nl: [
+          "De stappen volgen elkaar op, maar zijn geen strak schema. Een kind kan met de micro:bit beginnen naast de laatste Scratch-missies, en stap 1 kan ook tussendoor.",
+          "Bij elke stap staat wanneer een kind klaar is voor de volgende. Dat is een moment om samen te kijken, geen toets.",
+          "De Python-missies maken projecten uit Scratch opnieuw en laten de Scratch-blokken ernaast zien. Zo wordt de verbinding tussen blokken en tekst zichtbaar gemaakt, want die overstap gaat niet vanzelf.",
+          "De gesprekken over de techniek gaan over waarde en betekenis, en zijn daarom bedoeld als gesprek en niet als schrijfopdracht. Bij elk gesprek staat bij welke stap het goed past en een toelichting voor de begeleider."
+        ],
+        en: [
+          "The steps follow each other, but they are not a fixed schedule. A child can start with the micro:bit alongside the last Scratch missions, and step 1 can also be done in between.",
+          "Each step says when a child is ready for the next one. That is a moment to look together, not a test.",
+          "The Python missions remake projects from Scratch and show the Scratch blocks alongside. This makes the link between blocks and text visible, because that transition does not happen by itself.",
+          "The conversations about technology are about values and meaning, so they are meant as conversations and not as writing tasks. Each one says which step it fits and has a note for the teacher."
+        ]
+      }
+    },
+    {
       title: { nl: "Klopt het?", en: "Is it accurate?" },
       list: {
         nl: [
+          "In Python-missie 3 is de slimste aanpak steeds het midden te raden van wat nog kan. Dan heb je voor een getal van 1 tot 100 hoogstens zeven beurten nodig, omdat 2 tot de macht 7 is 128.",
+          "Bij de ster in Python-missie 2 draait de schildpad vijf keer 144 graden, samen 720 graden, dus twee keer rond.",
+          "Python maakt bij vergelijken verschil tussen hoofdletters en kleine letters, en Scratch niet. Python-missie 4 laat dat zien.",
+          "De Python-editor op deze site gebruikt Skulpt, dat Python in de browser uitvoert. Het kan het meeste uit de missies, maar is niet helemaal gelijk aan Python. Werkt iets in Thonny wel en hier niet, dan ligt het meestal aan Skulpt.",
           "Het speelveld is 480 bij 360 stappen, met x van -240 tot 240 en y van -180 tot 180. Een sprite kan iets buiten die rand komen, maar Scratch houdt altijd een stukje van de sprite in beeld.",
           "Scratch kan hoogstens 300 klonen tegelijk hebben. Daarboven maakt het blok geen nieuwe kloon meer.",
           "Het blok met = let niet op hoofdletters. In missie 8 telt parijs dus ook als goed antwoord.",
@@ -963,6 +1047,10 @@ const TEACHERS = {
           "Met <code class=\"sb\">when [space v] key pressed</code> beweegt een sprite schokkerig als je de toets ingedrukt houdt, door de vertraging van het toetsenbord. Daarom gebruikt missie 5 <code class=\"sb\">forever</code> met <code class=\"sb\">&lt;key (space v) pressed?&gt;</code>."
         ],
         en: [
+          "In Python mission 3 the smartest approach is always to guess the middle of what is still possible. Then a number from 1 to 100 takes at most seven tries, because 2 to the power of 7 is 128.",
+          "For the star in Python mission 2 the turtle turns 144 degrees five times, 720 degrees in all, so twice round.",
+          "When comparing, Python treats capital and small letters as different, and Scratch does not. Python mission 4 shows this.",
+          "The Python editor on this site uses Skulpt, which runs Python in the browser. It handles most of what the missions need, but it is not exactly the same as Python. If something works in Thonny but not here, Skulpt is usually the reason.",
           "The stage is 480 by 360 steps, with x from -240 to 240 and y from -180 to 180. A sprite can go a little beyond that edge, but Scratch always keeps part of the sprite in view.",
           "Scratch can have at most 300 clones at once. Beyond that, the block does not make a new clone.",
           "The = block ignores capital letters. In mission 8, paris also counts as a right answer.",

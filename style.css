@@ -36,7 +36,7 @@ a { color: var(--paars-donker); }
   padding: 2px 10px; border-radius: 6px;
 }
 .lang button.actief { background: white; color: var(--paars-donker); }
-main { max-width: 900px; margin: 0 auto; padding: 24px 20px 48px; }
+main { max-width: 1040px; margin: 0 auto; padding: 24px 20px 48px; }
 h1 { font-size: 32px; line-height: 1.2; margin: 8px 0 12px; }
 h2 { font-size: 23px; margin: 32px 0 10px; }
 .label { color: var(--grijs); font-weight: 700; font-size: 15px; text-transform: uppercase; letter-spacing: .04em; }
@@ -111,3 +111,57 @@ footer { text-align: center; color: var(--grijs); font-size: 14px; padding: 24px
 @media print {
   .top, .knoppen, footer { display: none; }
 }
+
+/* Leerlijn */
+.stappen-lijn { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }
+.stap-kaart {
+  display: flex; gap: 16px; align-items: flex-start; text-decoration: none; color: var(--tekst);
+  background: white; border: 2px solid var(--rand); border-radius: 12px; padding: 14px 18px;
+}
+.stap-kaart:hover { border-color: var(--paars); }
+.stap-kaart .stap-nr {
+  flex: none; width: 44px; height: 44px; border-radius: 50%; background: var(--paars); color: white;
+  font-weight: 700; font-size: 22px; display: flex; align-items: center; justify-content: center;
+}
+.stap-kaart.techniek { border-color: var(--oranje); }
+.stap-kaart.techniek .stap-nr { background: var(--oranje); }
+.stap-kaart .titel, .kaart .titel { font-weight: 700; font-size: 20px; display: block; }
+.stap-kaart .kort, .kaart .kort { display: block; color: var(--grijs); font-size: 16px; }
+.stap-kaart .voortgang { margin-top: 8px; max-width: 320px; }
+.stap-kaart .label { margin: 0; }
+details.begeleider { margin: 20px 0; border: 1px solid var(--rand); border-radius: 10px; padding: 10px 16px; background: white; }
+details.begeleider summary { cursor: pointer; font-weight: 700; color: var(--grijs); }
+.tabel-scroll { overflow-x: auto; }
+
+/* Python */
+.naast { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; margin-top: 10px; }
+.naast .label { margin: 0 0 4px; }
+@media (max-width: 760px) { .naast { grid-template-columns: 1fr; } }
+pre.py-code {
+  background: #1f2233; color: #f4f4f8; border-radius: 10px; padding: 12px 16px; margin: 10px 0 4px;
+  font-family: Consolas, "DejaVu Sans Mono", monospace; font-size: 16px; line-height: 1.5; overflow-x: auto;
+}
+.py-k { color: #ff9e64; font-weight: 700; }
+.py-b { color: #7dcfff; }
+.py-s { color: #9ece6a; }
+.py-c { color: #9aa0b8; font-style: italic; }
+.py-n { color: #e0af68; }
+code.py { font-family: Consolas, "DejaVu Sans Mono", monospace; background: #ecebf3; border-radius: 4px; padding: 1px 5px; font-size: 16px; }
+
+/* Editor */
+.editor-knoppen { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+.editor { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 900px) { .editor { grid-template-columns: 1fr; } }
+.editor textarea {
+  width: 100%; min-height: 420px; resize: vertical; font-family: Consolas, "DejaVu Sans Mono", monospace;
+  font-size: 16px; line-height: 1.5; padding: 12px; border: 2px solid var(--rand); border-radius: 10px;
+  background: #1f2233; color: #f4f4f8; tab-size: 4;
+}
+.editor-rechts .label { margin: 0 0 4px; }
+.py-uitvoer {
+  min-height: 120px; max-height: 260px; overflow: auto; margin: 0 0 12px; padding: 10px 12px;
+  background: white; border: 2px solid var(--rand); border-radius: 10px; font-family: Consolas, monospace; font-size: 15px; white-space: pre-wrap;
+}
+.py-invoer { font: inherit; border: 1px solid var(--paars); border-radius: 4px; padding: 0 4px; min-width: 120px; }
+.py-turtle { width: 480px; max-width: 100%; height: 360px; border: 2px solid var(--rand); border-radius: 10px; background: white; overflow: hidden; }
+.top nav { font-size: 17px; }
